@@ -1,0 +1,90 @@
+* {
+    transition: all 0.1s ease-in-out;
+    box-sizing: border-box;
+}
+
+body, .css-1v3fvcr, .stApp {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.project-card {
+    flex: 1 1 280px;
+    max-width: 350px;
+    height: 250px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+.project-card:hover {
+    box-shadow: 0 0 10px #007BFF;
+    cursor: pointer;
+}
+.project-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+.project-title {
+    font-weight: 700;
+    font-size: 18px;
+    margin-top: 10px;
+    color: #111;
+}
+.project-desc {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #444;
+}
+
+.cert-box {
+    flex: 1 1 280px;
+    max-width: 350px;
+    height: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 0 5px rgb(0 0 0 / 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 8px;
+}
+.cert-img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+.cert-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+    flex-grow: 1;
+}
+
+[data-theme="dark"] .project-card,
+[data-theme="dark"] .cert-box {
+    background-color: #222;
+    border-color: #555;
+}
+[data-theme="dark"] .project-title,
+[data-theme="dark"] .cert-title,
+[data-theme="dark"] .project-desc {
+    color: #eee;
+}
